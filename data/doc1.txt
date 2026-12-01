@@ -1,1 +1,40 @@
-hadoop mapreduce big data processing framework
+Jakarta -
+
+Wacana pemindahan badak Jawa (Rhinoceros sondaicus) yang semula berada di Taman Nasional Ujung Kulon (TNUK), Banten, ke Taman Nasional Alas Purwo, Jawa Timur menimbulkan pro-kontra. Keputusannya harus berdasarkan kajian ilmiah multidisiplin.
+
+Dosen Kelompok Keahlian Manajemen Sumber Daya Hayati, Sekolah Ilmu dan Teknologi Hayati Institut Teknologi Bandung (SITH ITB), Dr Ir Sofiatin, S Hut, MSi, menanggapi wacana tersebut. Sofiatin menilai pemindahan atau translokasi badak Jawa memerlukan kajian ilmiah multidisiplin yang menyeluruh,
+
+"Langkah ini bukan sekadar memindahkan satwa, melainkan membangun kembali populasi yang mandiri untuk menjamin keberlanjutan spesies," ungkap Sofiatin yang dilansir dari laman Institut Teknologi Bandung (ITB) pada Senin (23/11/2026), dikutip Selasa (24/11/2026).
+
+Pendapat yang dikemukakan oleh Sofiatin selaras dengan latar belakang penelitiannya yang berkaitan erat dengan upaya konservasi badak Jawa. Ia menyelesaikan studi doktoral pada Program Studi Doktor Biologi Institut Teknologi Bandung (ITB) melalui disertasi berjudul Estimasi Nilai Intrinsik Badak Jawa (Rhinoceros sondaicus) yang Berstatus Sangat Terancam Punah bagi Konservasi.
+
+Penelitian tersebut mengangkat kajian mengenai nilai intrinsik badak Jawa sebagai salah satu landasan dalam upaya konservasi spesies dengan status sangat terancam punah. Hal ini memberikan perspektif ilmiah bagi Sofiatin dalam melihat berbagai tantangan dan strategi pelestarian badak Jawa, termasuk wacana pengembangan habitat kedua melalui translokasi.
+Perlunya Kesesuaian Habitat
+
+Sofiatin mengungkapkan bahwa translokasi dapat menjadi salah satu strategi konservasi untuk mengurangi risiko kepunahan badak Jawa. Akan tetapi, keberhasilannya sangat bergantung pada kesesuaian habitat, ketersediaan pakan, kesehatan satwa, keamanan kawasan, serta dukungan masyarakat sekitar.
+
+"Selain keanekaragaman pakan, kondisi habitat harus memilik kanopi terbuka hingga semi-terbuka untuk mendukung pertumbuhan tumbuhan pakan, serta kanopi rapat sebagai cover (tempat berlindung) bagi badak Jawa. Ketersediaan air tawar, kubangan, mineral, kondisi topografi, suhu, kelembapan, dan daya dukung lingkungan (carrying capacity) juga menjadi faktor penting," jelas Sofiatun.
+
+Habitat baru harus mampu memenuhi kebutuhan ekologis badak Jawa. Berdasarkan penelitiannya pada tahun 2015-2016 di TNUK, teridentifikasi sekitar 80 jenis tumbuhan pakan badak Jawa, sementara penelitian sebelumnya mencatat sekitar 120 jenis.
+
+Ancaman Badak Stres Saat Relokasi
+
+Pemindahan ke kawasan yang jauh dari habitat asal berisiko menyebabkan stress selama pemindahan, apabila proses pengangkutan dan habitat tidak sesuai. Sofiatin menekankan pentingnya penilaian habitat secara menyeluruh sebelum traslokaksi dilakukan
+
+Selain Alas Purwo, kawasan yang relatif dekat dengan Ujung Kulon, seperti Suaka Margasatwa Cikepuh di Sukabumi, Jawa Barat, pernah menjadi perhatian dalam kajian risiko, tetapi tetap memerlukan penelitian untuk memastikan kelayakan.
+
+Tantangan Konservasi di Ujung Kulon
+
+Populasi badak Jawa yang terkonsentrasi di satu kawasan menghadapi berbagai ancaman, antara lain bencana alam, penyakit, keterbatasan habitat, serta risiko perkawinan antarindividu berkerabat dekat (inbreeding) yang bisa menurunkan keragaman genetic.
+
+Sofiatin juga mengungkapkan tantangan lainnya yaitu penyebaran tumbuhan langkap (Arenga obtusifolia) yang mampu menghambat pertumbuhan tumbuhan bawah, sumber pakan badak Jawa.
+
+Perkuat Konservasi TNUK
+
+Berdasarkan pemodelan populasi menggunakan perangkat lunak Vortex dalam penelitiannya, badak Jawa masih memiliki peluang bertahan selama 50 tahun. Akan tetapi, dalam scenario tertentu jumlah populasinya diproyeksikan dapat menyusut hingga sekitar separuh populasi awal, atau menjadi sekitar 33 individu. Hasil tersebut merupakan simulasi berdasarkan kondisi dan asumsi penelitian, bukan prediksi pasti populasi pada masa mendatang.
+
+Temuan ini menunjukkan bahwa TNUK masih berpotensi mendukung keberlangsungan badak jawa. Upaya konservasi dapat diperkuat melalui pemantauan oleh Rhino Monitoring Unit (RMU), pengawasan kesehatan melalui Rhino Health Unit (RHU), serta pemanfaatan teknologi seperti kamera jebak (camera trap) berbasis kecerdasan buatan (AI), drone termal, dan sistem patroli cerdas (smart patrol).
+
+"Selain itu, pengelolaan tumbuhan langkap, penelitian genetik dan reproduksi, pencegahan perburuan liar, serta kolaborasi pendanaan antara pemerintah, lembaga konservasi, perguruan tinggi, dan masyarakat perlu terus dikembangkan," tambah Sofiatin.
+
+Baca artikel detikedu, "Wacana Pemindahan Habitat Badak Jawa, Pakar ITB: Harus Berdasar Kajian Ilmiah" selengkapnya https://www.detik.com/edu/detikpedia/d-8767618/wacana-pemindahan-habitat-badak-jawa-pakar-itb-harus-berdasar-kajian-ilmiah.
