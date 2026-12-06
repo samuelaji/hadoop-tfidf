@@ -5,3 +5,6 @@ build/
 *.iml
 .vscode/
 .DS_Store
+
+out/
+target/
