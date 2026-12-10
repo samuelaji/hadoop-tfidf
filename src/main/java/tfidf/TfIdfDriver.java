@@ -1,3 +1,5 @@
+package tfidf;
+
 import org.apache.hadoop.conf.Configuration;
 import org.apache.hadoop.fs.FileStatus;
 import org.apache.hadoop.fs.FileSystem;
@@ -51,12 +53,12 @@ public class TfIdfDriver {
         // ===================================================================       
         Job job1 = Job.getInstance(conf, "TF-IDF Job 1 - WordCount");  // Instance job 1 menggunakan conf
         job1.setJarByClass(TfIdfDriver.class); // Menentukan file JAR job 1
-        job1.setMapperClass(job1WordCount.WordCountMapper.class); // Mapper utk memecah teks jadi pasangan
-        job1.setReducerClass(job1WordCount.WordCountReducer.class); // Reducer utk menjumlahkan frekuensi tiap kata per dokumen
+        job1.setMapperClass(Job1WordCount.WordCountMapper.class); // Mapper utk memecah teks jadi pasangan
+        job1.setReducerClass(Job1WordCount.WordCountReducer.class); // Reducer utk menjumlahkan frekuensi tiap kata per dokumen
         job1.setOutputKeyClass(Text.class); // Tipe class key output job 1 
         job1.setOutputValueClass(IntWritable.class); // Tipe class value output job 1    
         FileInputFormat.addInputPath(job1, inputPath); // Directory input utk job 1
-        FileOutputFormat.setOuputPath(job1, job1Out); // Directory penyimpanan output job 1
+        FileOutputFormat.setOutputPath(job1, job1Out); // Directory penyimpanan output job 1
 
         // Memeriksa apakah eksekusi berhasil
         if (!job1.waitForCompletion(true)) {
@@ -78,6 +80,7 @@ public class TfIdfDriver {
 
         if (!job2.waitForCompletion(true)) {
             System.err.println("Job 2 gagal dimuat");
+            System.exit(1);
         }
 
         // ===================================================================
