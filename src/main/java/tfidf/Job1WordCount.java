@@ -15,7 +15,7 @@ import org.apache.hadoop.mapreduce.lib.input.FileSplit;
 
 public class Job1WordCount {
 
-    // Daftar kata hubung & kata umum (stopwords) khusus Bahasa Indonesia
+    // Stopwords
     private static final Set<String> STOPWORDS = new HashSet<>(Arrays.asList(
             "ada", "adalah", "adanya", "adapun", "agak", "agar", "akan", "akankah",
             "akhir", "aku", "amat", "anda", "antar", "antara", "apa", "apabila",
