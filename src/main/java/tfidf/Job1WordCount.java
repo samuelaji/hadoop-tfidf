@@ -1,11 +1,14 @@
+// Menandakan file ini berada di dalam paket bernama tfidf.
 package tfidf;
 
+// Mengambil pustaka bawaan Java untuk mengolah kumpulan data dan memotong kalimat.
 import java.io.IOException;
 import java.util.Arrays;
 import java.util.HashSet;
 import java.util.Set;
 import java.util.StringTokenizer;
 
+// Mengambil pustaka inti Hadoop karena sistem ini memakai tipe data khusus Hadoop agar ringan saat dikirim antar jaringan.
 import org.apache.hadoop.io.IntWritable;
 import org.apache.hadoop.io.LongWritable;
 import org.apache.hadoop.io.Text;
@@ -15,7 +18,7 @@ import org.apache.hadoop.mapreduce.lib.input.FileSplit;
 
 public class Job1WordCount {
 
-    // Stopwords
+    // Daftar kata umum bahasa Indonesia yang tidak memiliki makna khusus untuk topik berita. Daftar ini disimpan memakai HashSet agar pengecekan kata berjalan cepat tanpa harus membaca satu per satu dari atas ke bawah.
     private static final Set<String> STOPWORDS = new HashSet<>(Arrays.asList(
             "ada", "adalah", "adanya", "adapun", "agak", "agar", "akan", "akankah",
             "akhir", "aku", "amat", "anda", "antar", "antara", "apa", "apabila",
@@ -63,28 +66,42 @@ public class Job1WordCount {
             "wah", "wahai", "waktu", "walau", "walaupun", "wong", "yaitu", "yakni", "yang"
     ));
 
+    // Kelas Mapper ini bertugas membersihkan teks berita dan memecahnya menjadi kata tunggal.
     public static class WordCountMapper extends Mapper<LongWritable, Text, Text, IntWritable> {
+
+        // Variabel penampung ditaruh di luar method map agar program tidak membuat objek baru terus menerus di setiap baris sehingga lebih hemat memori.
         private final static IntWritable one = new IntWritable(1);
         private Text wordDocKey = new Text();
 
         @Override
         public void map(LongWritable key, Text value, Context context) throws IOException, InterruptedException {
+            // Mengambil informasi file yang sedang dibaca untuk mendapatkan nama filenya agar program tahu asal dokumen dari setiap kata.
             FileSplit fileSplit = (FileSplit) context.getInputSplit();
             String fileName = fileSplit.getPath().getName();
 
+            // Mengubah semua huruf menjadi huruf kecil agar kata yang sama tidak dianggap berbeda, lalu menghapus angka serta tanda baca dan menggantinya dengan spasi agar kata yang memakai tanda hubung tetap terpisah.
             String line = value.toString().toLowerCase().replaceAll("[^a-z\\s]", " ");
+
+            // Memecah satu baris kalimat yang sudah bersih menjadi potongan kata tunggal berdasarkan spasi.
             StringTokenizer tokenizer = new StringTokenizer(line);
 
+            // Melakukan perulangan selama masih ada sisa kata di dalam baris tersebut.
             while (tokenizer.hasMoreTokens()) {
                 String word = tokenizer.nextToken();
+
+                // Menyaring kata agar hanya kata yang panjangnya lebih dari satu huruf dan bukan kata umum yang ikut diproses.
                 if (word.length() > 1 && !STOPWORDS.contains(word)) {
+                    // Menggabungkan kata dan nama file memakai simbol at agar Hadoop menghitung jumlah kata per dokumen secara terpisah.
                     wordDocKey.set(word + "@" + fileName);
+
+                    // Mengirimkan pasangan kata dan nama file beserta nilai satu keluar dari Mapper.
                     context.write(wordDocKey, one);
                 }
             }
         }
     }
 
+    // Kelas Reducer ini bertugas menerima kumpulan kata yang sama yang sudah dikelompokkan Hadoop lalu menjumlahkan seluruh kemunculannya.
     public static class WordCountReducer extends Reducer<Text, IntWritable, Text, IntWritable> {
         private IntWritable result = new IntWritable();
 
@@ -92,9 +109,13 @@ public class Job1WordCount {
         public void reduce(Text key, Iterable<IntWritable> values, Context context)
                 throws IOException, InterruptedException {
             int sum = 0;
+
+            // Menjumlahkan seluruh angka satu yang terkumpul untuk pasangan kata dan dokumen yang sama.
             for (IntWritable val : values) {
                 sum += val.get();
             }
+
+            // Menyimpan hasil penjumlahan akhir dan menuliskannya sebagai keluaran tahap pertama.
             result.set(sum);
             context.write(key, result);
         }
